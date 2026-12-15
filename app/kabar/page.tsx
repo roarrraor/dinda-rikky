@@ -58,6 +58,7 @@ export async function generateMetadata({
   };
 }
 
+// Halaman /kabar: undangan yang sama persis, metadata preview khusus teman.
 export default async function KabarPage({
   searchParams,
 }: {
