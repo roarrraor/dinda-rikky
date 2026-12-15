@@ -1721,7 +1721,8 @@ export function GiftSection({
             label: ID.gift.sendTo,
             name: giftReceiver?.trim() || ID.gift.address,
             value: address,
-            copy: giftReceiver ? `${giftReceiver} ${address}` : address,
+            copy:
+              "Penerima:\nDinda Intan Pratiwi\nNo Hp : Tanya Pengantin\n\nRT.010/002\nDusun Krajan Wetan\nKel/Des Mojosari, Kec. Sumbersuko, Lumajang, Jawa Timur 67316",
             small: true,
           },
         ]
