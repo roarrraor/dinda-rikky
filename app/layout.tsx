@@ -16,7 +16,6 @@ import "./globals.css";
 const manrope = Manrope({ subsets: ["latin"], variable: "--ff-manrope", display: "swap" });
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--ff-cormorant",
   display: "swap",
