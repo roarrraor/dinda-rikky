@@ -7,11 +7,11 @@ const SITE_URL = "https://dinda-rikky.love";
 // 5 foto Prawed untuk thumbnail OG — sama seperti halaman utama,
 // dipilih acak per tamu (hash nama).
 const OG_IMAGES = [
-  "/assets/illustrations/gallery-1.webp",
-  "/assets/illustrations/gallery-2.webp",
-  "/assets/illustrations/gallery-3.webp",
-  "/assets/illustrations/gallery-4.webp",
-  "/assets/illustrations/gallery-5.webp",
+  "/assets/illustrations/og-1.webp",
+  "/assets/illustrations/og-2.webp",
+  "/assets/illustrations/og-3.webp",
+  "/assets/illustrations/og-4.webp",
+  "/assets/illustrations/og-5.webp",
 ];
 
 function pickOgImage(seed?: string | null): string {
@@ -45,7 +45,7 @@ export async function generateMetadata({
       description,
       url,
       siteName: "Kabar Bahagia Dinda & Rikky",
-      images: [{ url: ogImage, width: 1080, height: 1935, alt: "Dinda & Rikky" }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: "Dinda & Rikky" }],
       locale: "id_ID",
       type: "website",
     },
